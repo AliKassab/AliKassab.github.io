@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:47:35.641Z",
+  "updated": "2026-12-03T07:35:13.782Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/829c326cfa1fcbaac3cfefcd613d837834e57905_full.jpg",
@@ -8,23 +8,30 @@
     "country": null,
     "level": 12,
     "gameCount": 82,
-    "totalHours": 2066,
-    "achievements": 573
+    "totalHours": 2072,
+    "achievements": 574
   },
   "recent": [
     {
       "appid": 2434310,
       "name": "Maximum Apocalypse",
-      "hours2w": 26.5,
-      "hoursTotal": 559,
+      "hours2w": 26,
+      "hoursTotal": 560,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2434310/capsule_231x87.jpg"
     },
     {
       "appid": 774361,
       "name": "Blasphemous",
-      "hours2w": 20.5,
+      "hours2w": 16.3,
       "hoursTotal": 55,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/capsule_231x87.jpg"
+    },
+    {
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "hours2w": 5,
+      "hoursTotal": 36,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
       "appid": 2114740,
@@ -46,13 +53,6 @@
       "hours2w": 0.2,
       "hoursTotal": 1,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/capsule_231x87.jpg"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "hours2w": 0,
-      "hoursTotal": 7,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/capsule_231x87.jpg"
     }
   ],
   "mostPlayed": [
@@ -65,7 +65,7 @@
     {
       "appid": 2434310,
       "name": "Maximum Apocalypse",
-      "hoursTotal": 559,
+      "hoursTotal": 560,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2434310/capsule_231x87.jpg"
     },
     {
