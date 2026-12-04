@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:35:13.782Z",
+  "updated": "2026-12-04T14:56:57.981Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/829c326cfa1fcbaac3cfefcd613d837834e57905_full.jpg",
@@ -8,29 +8,29 @@
     "country": null,
     "level": 12,
     "gameCount": 82,
-    "totalHours": 2072,
+    "totalHours": 2078,
     "achievements": 574
   },
   "recent": [
     {
       "appid": 2434310,
       "name": "Maximum Apocalypse",
-      "hours2w": 26,
+      "hours2w": 25.2,
       "hoursTotal": 560,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2434310/capsule_231x87.jpg"
     },
     {
       "appid": 774361,
       "name": "Blasphemous",
-      "hours2w": 16.3,
+      "hours2w": 14.3,
       "hoursTotal": 55,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/capsule_231x87.jpg"
     },
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 5,
-      "hoursTotal": 36,
+      "hours2w": 11.6,
+      "hoursTotal": 42,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
