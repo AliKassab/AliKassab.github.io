@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:56:57.981Z",
+  "updated": "2026-12-05T15:42:29.617Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/829c326cfa1fcbaac3cfefcd613d837834e57905_full.jpg",
@@ -8,8 +8,8 @@
     "country": null,
     "level": 12,
     "gameCount": 82,
-    "totalHours": 2078,
-    "achievements": 574
+    "totalHours": 2082,
+    "achievements": 575
   },
   "recent": [
     {
@@ -20,18 +20,18 @@
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2434310/capsule_231x87.jpg"
     },
     {
-      "appid": 774361,
-      "name": "Blasphemous",
-      "hours2w": 14.3,
-      "hoursTotal": 55,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/capsule_231x87.jpg"
-    },
-    {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 11.6,
-      "hoursTotal": 42,
+      "hours2w": 15.2,
+      "hoursTotal": 46,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
+    },
+    {
+      "appid": 774361,
+      "name": "Blasphemous",
+      "hours2w": 12.4,
+      "hoursTotal": 55,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/capsule_231x87.jpg"
     },
     {
       "appid": 2114740,
@@ -41,18 +41,18 @@
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2114740/capsule_231x87.jpg"
     },
     {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "hours2w": 0.5,
+      "hoursTotal": 98,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_231x87.jpg"
+    },
+    {
       "appid": 359550,
       "name": "Tom Clancy's Rainbow Six Siege",
       "hours2w": 0.3,
       "hoursTotal": 580,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/359550/capsule_231x87.jpg"
-    },
-    {
-      "appid": 304240,
-      "name": "Resident Evil",
-      "hours2w": 0.2,
-      "hoursTotal": 1,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/capsule_231x87.jpg"
     }
   ],
   "mostPlayed": [
@@ -77,7 +77,7 @@
     {
       "appid": 1091500,
       "name": "Cyberpunk 2077",
-      "hoursTotal": 97,
+      "hoursTotal": 98,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_231x87.jpg"
     },
     {
