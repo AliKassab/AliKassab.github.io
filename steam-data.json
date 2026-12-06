@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:42:29.617Z",
+  "updated": "2026-12-06T15:44:21.300Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/829c326cfa1fcbaac3cfefcd613d837834e57905_full.jpg",
@@ -8,7 +8,7 @@
     "country": null,
     "level": 12,
     "gameCount": 82,
-    "totalHours": 2082,
+    "totalHours": 2085,
     "achievements": 575
   },
   "recent": [
@@ -22,14 +22,14 @@
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 15.2,
-      "hoursTotal": 46,
+      "hours2w": 16.7,
+      "hoursTotal": 47,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
       "appid": 774361,
       "name": "Blasphemous",
-      "hours2w": 12.4,
+      "hours2w": 11.7,
       "hoursTotal": 55,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/capsule_231x87.jpg"
     },
@@ -43,8 +43,8 @@
     {
       "appid": 1091500,
       "name": "Cyberpunk 2077",
-      "hours2w": 0.5,
-      "hoursTotal": 98,
+      "hours2w": 2.1,
+      "hoursTotal": 99,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_231x87.jpg"
     },
     {
@@ -77,7 +77,7 @@
     {
       "appid": 1091500,
       "name": "Cyberpunk 2077",
-      "hoursTotal": 98,
+      "hoursTotal": 99,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_231x87.jpg"
     },
     {
