@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:18:58.168Z",
+  "updated": "2026-12-13T21:47:31.055Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/829c326cfa1fcbaac3cfefcd613d837834e57905_full.jpg",
@@ -8,15 +8,15 @@
     "country": null,
     "level": 12,
     "gameCount": 83,
-    "totalHours": 2100,
+    "totalHours": 2101,
     "achievements": 577
   },
   "recent": [
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 26.7,
-      "hoursTotal": 57,
+      "hours2w": 27.2,
+      "hoursTotal": 58,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
@@ -36,16 +36,9 @@
     {
       "appid": 2114740,
       "name": "Blasphemous 2",
-      "hours2w": 3,
+      "hours2w": 0.8,
       "hoursTotal": 3,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2114740/capsule_231x87.jpg"
-    },
-    {
-      "appid": 359550,
-      "name": "Tom Clancy's Rainbow Six Siege",
-      "hours2w": 0.3,
-      "hoursTotal": 580,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/359550/capsule_231x87.jpg"
     },
     {
       "appid": 304240,
