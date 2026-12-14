@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-13T21:47:31.055Z",
+  "updated": "2026-12-14T23:30:24.388Z",
   "profile": {
     "name": "Ali",
-    "avatar": "https://avatars.steamstatic.com/829c326cfa1fcbaac3cfefcd613d837834e57905_full.jpg",
+    "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
     "url": "https://steamcommunity.com/profiles/76561198980920161/",
     "memberSince": 2019,
     "country": null,
     "level": 12,
     "gameCount": 83,
-    "totalHours": 2101,
-    "achievements": 577
+    "totalHours": 2105,
+    "achievements": 601
   },
   "recent": [
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 27.2,
-      "hoursTotal": 58,
+      "hours2w": 31.5,
+      "hoursTotal": 62,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
@@ -36,7 +36,7 @@
     {
       "appid": 2114740,
       "name": "Blasphemous 2",
-      "hours2w": 0.8,
+      "hours2w": 0.2,
       "hoursTotal": 3,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2114740/capsule_231x87.jpg"
     },
@@ -46,6 +46,13 @@
       "hours2w": 0.2,
       "hoursTotal": 1,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/capsule_231x87.jpg"
+    },
+    {
+      "appid": 774361,
+      "name": "Blasphemous",
+      "hours2w": 0,
+      "hoursTotal": 55,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/capsule_231x87.jpg"
     }
   ],
   "mostPlayed": [
