@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:24:39.006Z",
+  "updated": "2026-12-16T17:19:57.277Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
@@ -15,7 +15,7 @@
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 31.5,
+      "hours2w": 30.9,
       "hoursTotal": 62,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
@@ -29,9 +29,16 @@
     {
       "appid": 2434310,
       "name": "Maximum Apocalypse",
-      "hours2w": 3.4,
+      "hours2w": 2.7,
       "hoursTotal": 563,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2434310/capsule_231x87.jpg"
+    },
+    {
+      "appid": 292030,
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "hours2w": 0.1,
+      "hoursTotal": 69,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/capsule_231x87.jpg"
     },
     {
       "appid": 774361,
