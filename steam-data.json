@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:27:54.466Z",
+  "updated": "2026-12-21T15:36:08.709Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
@@ -15,16 +15,9 @@
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 19.9,
+      "hours2w": 18.4,
       "hoursTotal": 67,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
-    },
-    {
-      "appid": 1091500,
-      "name": "Cyberpunk 2077",
-      "hours2w": 3.4,
-      "hoursTotal": 102,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_231x87.jpg"
     },
     {
       "appid": 2434310,
