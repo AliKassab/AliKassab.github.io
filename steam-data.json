@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:12:09.783Z",
+  "updated": "2026-12-23T13:56:09.486Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
@@ -46,6 +46,13 @@
       "hours2w": 0,
       "hoursTotal": 62,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/capsule_231x87.jpg"
+    },
+    {
+      "appid": 304240,
+      "name": "Resident Evil",
+      "hours2w": 0,
+      "hoursTotal": 1,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/capsule_231x87.jpg"
     }
   ],
   "mostPlayed": [
