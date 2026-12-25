@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:59:10.842Z",
+  "updated": "2026-12-25T13:56:57.408Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
@@ -8,23 +8,23 @@
     "country": null,
     "level": 12,
     "gameCount": 84,
-    "totalHours": 2110,
+    "totalHours": 2111,
     "achievements": 602
   },
   "recent": [
     {
       "appid": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours2w": 14.9,
+      "hours2w": 14.4,
       "hoursTotal": 67,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
-      "appid": 2434310,
-      "name": "Maximum Apocalypse",
-      "hours2w": 0.5,
-      "hoursTotal": 563,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2434310/capsule_231x87.jpg"
+      "appid": 1501750,
+      "name": "Lords of the Fallen",
+      "hours2w": 0.6,
+      "hoursTotal": 1,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1501750/capsule_231x87.jpg"
     },
     {
       "appid": 292030,
