@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:07:22.988Z",
+  "updated": "2026-12-30T14:27:17.078Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
@@ -25,13 +25,6 @@
       "hours2w": 2.1,
       "hoursTotal": 2,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1501750/capsule_231x87.jpg"
-    },
-    {
-      "appid": 292030,
-      "name": "The Witcher 3: Wild Hunt — Remastered",
-      "hours2w": 0.1,
-      "hoursTotal": 69,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/capsule_231x87.jpg"
     },
     {
       "appid": 2434310,
