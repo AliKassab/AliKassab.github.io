@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:27:17.078Z",
+  "updated": "2026-12-31T14:39:24.388Z",
   "profile": {
     "name": "Ali",
     "avatar": "https://avatars.steamstatic.com/ed4f380c90b4a78c609e3fee056762452f66fda2_full.jpg",
@@ -13,18 +13,18 @@
   },
   "recent": [
     {
-      "appid": 1174180,
-      "name": "Red Dead Redemption 2",
-      "hours2w": 5.1,
-      "hoursTotal": 67,
-      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
-    },
-    {
       "appid": 1501750,
       "name": "Lords of the Fallen",
       "hours2w": 2.1,
       "hoursTotal": 2,
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1501750/capsule_231x87.jpg"
+    },
+    {
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "hours2w": 0.2,
+      "hoursTotal": 67,
+      "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_231x87.jpg"
     },
     {
       "appid": 2434310,
